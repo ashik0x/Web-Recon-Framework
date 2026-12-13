@@ -32,17 +32,17 @@ It does not exploit, brute-force or attack anything. Its output is a list of
 
 Example output using the placeholder domain `example.com`.
 
-**Interface**
+### Main Interface
 
-![Menu](docs/screenshot-menu.png)
+![Recon Interface](screenshot-menu.png)
 
-**Running recon**
+### Running Reconnaissance
 
-![Run](docs/screenshot-run.png)
+![Recon Execution](screenshot-run.png)
 
-**Report summary**
+### Generated Report
 
-![Report](docs/screenshot-report.png)
+![Recon Report](screenshot-report.png)
 
 ## Scope safety
 
